@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <style>
+    .m { font-family: Consolas, 'Courier New', monospace; font-size: 20px; }
+    .p { fill: #00e5ff; } .c { fill: #e9d5ff; } .k { fill: #ff2bd6; } .g { fill: #4ade80; } .y { fill: #fde047; }
+    .l { opacity: 0; animation: show 0.01s forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .cur { animation: blink 1s steps(1) infinite; fill: #00e5ff; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="1000" height="330" rx="14" fill="#0a0716" stroke="#7c3aed" stroke-width="2"/>
+  <rect width="1000" height="42" rx="14" fill="#1a1033"/>
+  <rect y="28" width="1000" height="14" fill="#1a1033"/>
+  <circle cx="28" cy="21" r="7" fill="#ff5f56"/><circle cx="52" cy="21" r="7" fill="#ffbd2e"/><circle cx="76" cy="21" r="7" fill="#27c93f"/>
+  <text x="500" y="27" text-anchor="middle" class="m c" style="font-size:15px">lucas@github: ~</text>
+
+  <g class="m">
+    <text x="30" y="85" class="l" style="animation-delay:0.4s"><tspan class="p">$</tspan> <tspan class="c">whoami</tspan></text>
+    <text x="30" y="115" class="l g" style="animation-delay:1.2s">lucas · dev full-stack em construção constante</text>
+
+    <text x="30" y="155" class="l" style="animation-delay:2.2s"><tspan class="p">$</tspan> <tspan class="c">ls projetos/</tspan></text>
+    <text x="30" y="185" class="l" style="animation-delay:3.0s"><tspan class="k">bot-de-vendas/</tspan>  <tspan class="k">pdv-adega/</tspan>  <tspan class="k">cliphub/</tspan>  <tspan class="k">surreal-gaming/</tspan></text>
+
+    <text x="30" y="225" class="l" style="animation-delay:4.0s"><tspan class="p">$</tspan> <tspan class="c">cat stack.txt</tspan></text>
+    <text x="30" y="255" class="l y" style="animation-delay:4.8s">Node.js · JavaScript · TypeScript · SQLite · Discord bots · Pix</text>
+
+    <text x="30" y="295" class="l" style="animation-delay:5.8s"><tspan class="p">$</tspan> <tspan class="c">status</tspan> <tspan class="g">→ online, codando e subindo commit</tspan> <tspan class="cur">█</tspan></text>
+  </g>
+</svg>
