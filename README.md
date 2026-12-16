@@ -1,36 +1,21 @@
 <div align="center">
 
-<img src="header.svg" alt="LK — Lucas Augusto" width="100%"/>
-
-</div>
+<img src="header.svg" alt="Lucas Augusto — Dev Bruxo nível 99" width="100%"/>
 
 <br/>
 
-### 🃏 Quem sou eu
-
-Eu construo o que o negócio precisa pra rodar sozinho: **bot que vende**, **PDV que fecha o caixa**, **site que converte** e a **automação** que mata o trabalho repetitivo.
-Sem enrolação — ideia na mesa, sistema no ar.
+<img src="stats.svg" alt="Status do personagem" width="100%"/>
 
 <img src="divider.svg" width="100%" alt=""/>
 
-### ♠️ Minha mão
+<img src="quests.svg" alt="Missões ativas" width="100%"/>
 
-<div align="center">
-<img src="projects.svg" alt="Projetos: Bot de Vendas, PDV Adega, ClipHub, Surreal Gaming" width="100%"/>
+<img src="divider.svg" width="100%" alt=""/>
+
+<img src="achievements.svg" alt="Conquistas desbloqueadas" width="100%"/>
+
+<img src="divider.svg" width="100%" alt=""/>
+
+<img src="footer.svg" alt="Continue? Insira 1 commit para jogar" width="100%"/>
+
 </div>
-
-<img src="divider.svg" width="100%" alt=""/>
-
-### 🪙 Fichas na mesa
-
-<div align="center">
-<img src="chips.svg" alt="Node, JS, TS, SQLite, Discord, Pix, Vite, Git" width="100%"/>
-</div>
-
-<img src="divider.svg" width="100%" alt=""/>
-
-### 📬 Quer jogar junto?
-
-Tem projeto? Abre uma *issue* num repositório público meu e a gente conversa.
-
-<img src="footer.svg" width="100%" alt="All in. Git push."/>
