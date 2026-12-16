@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><g transform="translate(70 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#ffd400" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#ffd400" stroke="#0a0a0a" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#0a0a0a">NODE</text></g></g><g transform="translate(193 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.1s" begin="0.3s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#ff3d2e" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#ff3d2e" stroke="#f5f0e6" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#f5f0e6">JS</text></g></g><g transform="translate(316 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#0a0a0a" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#ffd400" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#0a0a0a" stroke="#ffd400" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#ffd400">TS</text></g></g><g transform="translate(439 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.6s" begin="0.8999999999999999s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#f5f0e6" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#f5f0e6" stroke="#0a0a0a" stroke-width="2"/>
+<text y="4" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="13" fill="#0a0a0a">SQLITE</text></g></g><g transform="translate(562 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.1s" begin="1.2s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#ff3d2e" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#ff3d2e" stroke="#f5f0e6" stroke-width="2"/>
+<text y="4" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="13" fill="#f5f0e6">DISCORD</text></g></g><g transform="translate(685 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#ffd400" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#ffd400" stroke="#0a0a0a" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#0a0a0a">PIX</text></g></g><g transform="translate(808 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.6s" begin="1.7999999999999998s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#0a0a0a" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#ffd400" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#0a0a0a" stroke="#ffd400" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#ffd400">VITE</text></g></g><g transform="translate(931 100)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.1s" begin="2.1s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="48" rx="44" ry="8" fill="#000" opacity=".35"/>
+<circle r="46" fill="#f5f0e6" stroke="#0a0a0a" stroke-width="3"/>
+<circle r="38" fill="none" stroke="#ff3d2e" stroke-width="3" stroke-dasharray="10 8"/>
+<circle r="29" fill="#f5f0e6" stroke="#ff3d2e" stroke-width="2"/>
+<text y="6" text-anchor="middle" font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-size="19" fill="#ff3d2e">GIT</text></g></g></svg>
